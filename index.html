@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cenematrickrs Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        :root {
+            --brand-purple: #6f42c1;
+            --brand-light-purple: #f3f0fc;
+            --brand-dark: #212529;
+        }
+        .bg-purple { background-color: var(--brand-purple); }
+        .text-purple { color: var(--brand-purple); }
+        .btn-purple { 
+            background-color: var(--brand-purple); 
+            color: white; 
+        }
+        .btn-purple:hover { 
+            background-color: #5a32a3; 
+            color: white; 
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #fff5f5 0%, var(--brand-light-purple) 100%);
+            padding: 80px 0;
+        }
+        .partner-card {
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            transition: transform 0.2s;
+        }
+        .partner-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .footer-link {
+            color: #adb5bd;
+            text-decoration: none;
+        }
+        .footer-link:hover {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-purple" href="#">CENEMATRICKRS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+                <button class="btn btn-purple px-4">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 mb-5 mb-lg-0">
+                    <h1 class="display-4 fw-bold text-dark mb-3">Optimize Your Business With Us</h1>
+                    <p class="lead text-muted mb-4">We provide premium business solutions designed to scale your operational efficiency and customer engagement effortlessly.</p>
+                    <div class="d-flex gap-3 align-items-center bg-white p-3 shadow-sm rounded">
+                        <span class="fw-bold text-purple"><i class="bi bi-shield-check me-2"></i> Trusted Platform</span>
+                        <div class="vr"></div>
+                        <span class="text-muted">Over 10,000+ Active Users Globally</span>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="card shadow border-0 p-4">
+                        <h4 class="fw-bold mb-3 text-purple">Enquire Now</h4>
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label text-muted small fw-bold">Full Name</label>
+                                <input type="text" class="form-control" placeholder="Enter your name">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label text-muted small fw-bold">Email Address</label>
+                                <input type="email" class="form-control" placeholder="name@example.com">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label text-muted small fw-bold">Select Service</label>
+                                <select class="form-select">
+                                    <option selected>Choose a solution...</option>
+                                    <option>E-commerce Management</option>
+                                    <option>Digital Marketing</option>
+                                    <option>Consulting</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-purple w-100 py-2">Submit Request</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-5 bg-white">
+        <div class="container text-center">
+            <span class="text-uppercase text-purple fw-bold tracking-wider small">Our Offerings</span>
+            <h2 class="fw-bold mb-5 mt-2">Solutions We Provide</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="partner-card p-4 h-100 text-start bg-light">
+                        <div class="fs-1 text-purple mb-3"><i class="bi bi-cart3"></i></div>
+                        <h5 class="fw-bold">E-Commerce Integrations</h5>
+                        <p class="text-muted small">Seamless connections with Amazon, Flipkart, and Myntra platforms.</p>
+                        <a href="#" class="text-purple text-decoration-none small fw-bold">Learn More &rarr;</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="partner-card p-4 h-100 text-start bg-light">
+                        <div class="fs-1 text-danger mb-3"><i class="bi bi-lightning-charge"></i></div>
+                        <h5 class="fw-bold">Fast-Track Delivery</h5>
+                        <p class="text-muted small">Optimized supply chain routes for hyper-local and nationwide reach.</p>
+                        <a href="#" class="text-purple text-decoration-none small fw-bold">Learn More &rarr;</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="partner-card p-4 h-100 text-start bg-light">
+                        <div class="fs-1 text-success mb-3"><i class="bi bi-graph-up-arrow"></i></div>
+                        <h5 class="fw-bold">Growth Analytics</h5>
+                        <p class="text-muted small">Real-time charts, predictive tracking metrics, and custom reports.</p>
+                        <a href="#" class="text-purple text-decoration-none small fw-bold">Learn More &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-purple text-white py-4 text-center">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-center gap-4 align-items-center">
+                <span class="fw-bold"><i class="bi bi-check-circle-fill me-2"></i> ISO Certified</span>
+                <span class="fw-bold"><i class="bi bi-clock-history me-2"></i> 24/7 Live Monitoring</span>
+                <span class="fw-bold"><i class="bi bi-award-fill me-2"></i> Award Winning Support</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">What Our Customers Say</h2>
+                <p class="text-muted">Real reviews from established industry leaders</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-3 text-center">
+                    <div class="bg-white p-3 border rounded shadow-sm">
+                        <div class="bg-secondary rounded mx-auto mb-3" style="width: 100px; height: 100px; background-image: url('https://via.placeholder.com/100'); background-size: cover;"></div>
+                        <h6 class="fw-bold mb-1">Alex Mercer</h6>
+                        <p class="text-muted small mb-2">CEO, RetailCorp</p>
+                        <p class="small text-secondary">"This tool transformed our workflow in under a month."</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="bg-white p-3 border rounded shadow-sm">
+                        <div class="bg-secondary rounded mx-auto mb-3" style="width: 100px; height: 100px; background-image: url('https://via.placeholder.com/100'); background-size: cover;"></div>
+                        <h6 class="fw-bold mb-1">Jane Doe</h6>
+                        <p class="text-muted small mb-2">Operations Head</p>
+                        <p class="small text-secondary">"Customer service support is unparalleled and lightning-fast."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-white">
+        <div class="container" style="max-width: 800px;">
+            <h2 class="fw-bold text-center mb-4">Frequently Asked Questions</h2>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button text-purple fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                            How long does the setup onboarding process take?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body text-muted">
+                            Our standard onboarding structure usually takes between 24 to 48 hours depending on your current system infrastructure.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed fw-bold text-purple" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                            Are there hidden fees associated with API connections?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body text-muted">
+                            No, all platform operational and maintenance expenses are strictly transparently outlined within your base quote layer.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-purple mb-3">CENEMATRICKRS</h5>
+                    <p class="small text-muted">Emporing digital businesses with robust data metrics and execution workflows globally.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link">Career Portal</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Newsletter</h5>
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control form-control-sm bg-secondary text-white border-0" placeholder="Your Email">
+                        <button class="btn btn-purple btn-sm" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary mt-4 mb-3">
+            <div class="text-center small text-muted">
+                &copy; 2026 BrandLogo Inc. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
